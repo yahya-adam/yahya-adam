@@ -39,7 +39,7 @@ Currently pursuing my **M.Sc. in Data Management** (Germany), focusing on cloud 
 *Developed a custom graphic engine and data layer for cross-functional teams to parse vast file blocks.*
 *   **Stack:** Python, Custom UI, PostgreSQL, MongoDB
 *   **Impact:** Mapped relational records to Postgres while moving unstructured files (PDFs/Word) to MongoDB, cutting retrieval time by 80%.
-*   🔗 [View Repository](https://github.com/yahya-adam/imoprt-for-an-evolving-GUI) *(Note: Repo pending rename)*
+*   🔗 [View Repository](https://github.com/yahya-adam/Hybrid-Polyglot-Storage) 
 
 #### 🛡️ Secured IoT Sensor Data Ingestion System
 *Engineered a hardened application to ingest and protect sensitive IoT sensor telemetry.*
